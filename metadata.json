@@ -1,0 +1,6 @@
+{
+  "name": "OmniPost - Social Auto-Scheduler & Cross-Platform Publisher",
+  "description": "Cross-platform social media publishing studio to compose, customize per network, preview live, and automatically schedule posts across Instagram, Facebook, X, and LinkedIn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
